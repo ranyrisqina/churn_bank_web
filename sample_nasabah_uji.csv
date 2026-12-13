@@ -1,0 +1,16 @@
+CreditScore,Geography,Gender,Age,Tenure,Balance,NumOfProducts,HasCrCard,IsActiveMember,EstimatedSalary
+585,France,Male,36,7,0.0,2,1,0,94283.09
+525,Germany,Male,33,4,131023.76,2,0,0,55072.93
+557,Spain,Female,40,4,0.0,2,0,1,105433.53
+639,Spain,Male,34,5,139393.19,2,0,0,33950.08
+640,Spain,Female,34,3,77826.8,1,1,1,168544.85
+559,Spain,Male,34,0,0.0,1,1,0,182988.94
+595,Germany,Male,30,9,130682.11,2,1,1,57862.88
+706,Germany,Female,29,6,185544.36,1,1,0,171037.63
+505,France,Male,49,7,80001.23,1,0,0,135180.11
+714,France,Female,40,0,0.0,2,1,0,62762.12
+699,Germany,Female,54,3,111009.32,1,1,1,155905.79
+625,France,Female,38,7,0.0,1,1,0,164804.02
+721,France,Male,35,10,0.0,2,1,0,71594.26
+727,Spain,Female,31,10,96997.09,2,0,0,76614.04
+670,France,Male,38,10,89416.99,1,0,0,144275.39
